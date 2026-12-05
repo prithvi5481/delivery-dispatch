@@ -1,0 +1,2 @@
+# Store text files with LF line endings, so files mounted into Linux containers work on Windows.
+* text=auto eol=lf
